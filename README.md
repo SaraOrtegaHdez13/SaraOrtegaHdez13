@@ -1,6 +1,20 @@
-# INDICE
+<TABLE>
+    <TR>
+        <TH STYLE="font-size: 28px" > ¡BIENVENIDO/A! </TH>
+        <td> <img src="goodbye_5821932.png" width="50" height="50"></img></td>
+    </TR>
+</TABLE>
 
-[1. Generales](GENERALES.md)
-[2. Interés](INTERES.md)
-[1. Generales](.md)
-[1. Generales](GENERALES.md)
+<TABLE>
+    <TR>
+        <TD> <a href="GENERALES.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
+  GENERALES
+</a> </TD>
+        <TD> <a href="INTERES.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
+  INTERES </a> </TD>
+        <TD> <a href="SOFTSKILL.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
+  SOFTSKILL </a> </TD>
+        <TD> <a href="DEVSKILLL.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
+  DEVSKILL </a> </TD>
+    </TR>
+</TABLE>
