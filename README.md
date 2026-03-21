@@ -11,10 +11,10 @@
   GENERALES
 </a> </TD>
         <TD> <a href="INTERES.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
-  INTERES </a> </TD>
-        <TD> <a href="SOFTSKILL.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
+  INTERESES </a> </TD>
+        <TD> <a href="SOFTSKILLS.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
   SOFTSKILL </a> </TD>
-        <TD> <a href="DEVSKILLL.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
+        <TD> <a href="DEVSKILL.md" style="background-color: white; color: black; padding: 5px; border-radius: 8px; text-decoration: none; display: inline-block; font-weight: bold">
   DEVSKILL </a> </TD>
     </TR>
 </TABLE>
